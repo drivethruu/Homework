@@ -1,0 +1,31 @@
+html {
+  height: 100%;
+}
+body {
+  min-height: 100px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  background-image: linear-gradient(to bottom, #172d9d, #787cfe);
+}
+
+@font-face {
+  font-family: "Rushblade Demo";
+  src: url("download/Rushblade Demo.ttf") format("ttf");
+  font-style: italic;
+}
+img {
+  display: block;
+  margin-top: -80px;
+  margin-left: 450px;
+  margin-right: 450px;
+  width: 35%;
+}
+h1 {
+  text-align: center;
+  color: white;
+  font-family: "Rushblade Demo", Italic, sans-serif;
+  margin-top: -100px;
+  margin-right: 15px;
+}
